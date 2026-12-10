@@ -442,7 +442,7 @@ export default function App() {
             <span>اشتراک</span>
           </button>
         </div>
-      <OrganizationServices business={"پلتفرم آموزش هوش مصنوعی، معرفی ابزارهای"} />
+
 </header>
 
       {/* Main Content Area */}
