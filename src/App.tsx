@@ -160,7 +160,7 @@ export default function App() {
       )}
 
       {/* Header / Navbar */}
-      <header className="sticky top-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-b border-white/10 shadow-lg">
+      <header className="sticky top-0 z-40 bg-[#0F172A]/95 border-b border-white/10 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
           {/* Logo & Brand */}
@@ -1225,11 +1225,12 @@ export default function App() {
       <footer className="mt-20 border-t border-white/10 bg-[#0F172A]/80 py-8 text-center text-xs text-neutral-400">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p>© ۱۴۰۳ پلتفرم Danix.ai. کلیه حقوق برای آکادمی هوش مصنوعی نوجوانان محفوظ است.</p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <span className="cursor-pointer hover:text-white" onClick={() => navigateTo('catalog')}>دوره‌ها</span>
             <span className="cursor-pointer hover:text-white" onClick={() => navigateTo('ide')}>کلود آیدی</span>
             <span className="cursor-pointer hover:text-white" onClick={() => navigateTo('bot')}>DanixBot</span>
             <span className="cursor-pointer hover:text-white" onClick={() => navigateTo('pricing')}>تعرفه پلن‌ها</span>
+            <OrganizationServices business={"پلتفرم آموزش هوش مصنوعی، معرفی ابزارهای"} className="text-white hover:text-primary" />
           </div>
         </div>
       </footer>
