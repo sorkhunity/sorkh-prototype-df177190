@@ -1,12 +1,12 @@
 :root {
-  --bg-primary: #1E1B4B;
-  --bg-secondary: #4F46E5;
-  --color-accent: #F43F5E;
-  --color-surface: #1E1B4B;
-  --color-surface-hover: #1E1B4B;
-  --color-border: rgba(255, 255, 255, 0.12);
-  --color-text-main: #F43F5E;
-  --color-text-muted: #F43F5E;
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+  --color-accent: #38BDF8;
+  --color-surface: #1E293B;
+  --color-surface-hover: #334155;
+  --color-border: rgba(56, 189, 248, 0.2);
+  --color-text-main: #F8FAFC;
+  --color-text-muted: #94A3B8;
 }
 
 body {
@@ -25,12 +25,12 @@ body {
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #1E1B4B;
+  background: #0F172A;
 }
 ::-webkit-scrollbar-thumb {
-  background: #4F46E5;
+  background: #38BDF8;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #F43F5E;
+  background: #0284C7;
 }
