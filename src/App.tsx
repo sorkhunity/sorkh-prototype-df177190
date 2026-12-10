@@ -38,7 +38,12 @@ export default function App() {
   const [isBotThinking, setIsBotThinking] = useState<boolean>(false);
 
   // Pricing & Checkout modal state
-  const [selectedPlanForCheckout, setSelectedPlanForCheckout] = useState<string | null>(null);
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [authMode, setAuthMode] = useState<'login' | 'register'>('login');
+  const [authEmail, setAuthEmail] = useState('');
+  const [authPassword, setAuthPassword] = useState('');
+  const [authName, setAuthName] = useState('');
+  const [isLoggedIn, setIsLoggedIn] = useState(true);
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'yearly'>('monthly');
   const [paymentState, setPaymentState] = useState<'idle' | 'processing' | 'success' | 'error'>('idle');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -253,19 +258,149 @@ export default function App() {
               </div>
             </div>
 
-            <div 
-              className="flex items-center gap-3 bg-[#38BDF8]/40 border border-white/15 px-3 py-1.5 rounded-2xl cursor-pointer hover:bg-[#38BDF8]/60 transition-all"
-              onClick={() => navigateTo('dashboard')}
-            >
-              <img 
-                src={user.avatar} 
-                alt={user.name} 
-                className="w-10 h-10 rounded-xl object-cover border-2 border-[#38BDF8]" 
-              />
-              <div className="hidden sm:block text-start">
-                <p className="text-sm font-bold text-white">{user.name}</p>
-                <p className="text-[11px] text-[#38BDF8] font-semibold">{user.rank}</p>
-              </div>
+            {/* Auth / Login Register Panel */}
+            <div className="relative">
+              <button 
+                type="button"
+                onClick={() => setAuthModalOpen(true)}
+                className="flex items-center gap-2.5 bg-[#38BDF8]/20 border border-[#38BDF8]/40 hover:bg-[#38BDF8]/30 px-3.5 py-2 rounded-2xl cursor-pointer transition-all text-white font-medium text-sm shadow-sm"
+              >
+                <div className="w-8 h-8 rounded-xl bg-[#38BDF8] text-[#0F172A] font-black flex items-center justify-center text-xs">
+                  {isLoggedIn ? user.name.charAt(0) : 'ورود'}
+                </div>
+                <div className="hidden sm:block text-start">
+                  <p className="text-xs font-bold text-white leading-tight">{isLoggedIn ? user.name : 'حساب کاربری'}</p>
+                  <p className="text-[10px] text-[#38BDF8] font-semibold">{isLoggedIn ? user.rank : 'ورود / ثبت‌نام'}</p>
+                </div>
+              </button>
+
+              {authModalOpen && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+                  <div className="w-full max-w-md bg-[#0F172A] border border-[#8B5CF6]/40 rounded-3xl p-6 text-white shadow-2xl relative animate-in fade-in zoom-in-95 duration-200">
+                    <button 
+                      type="button"
+                      onClick={() => setAuthModalOpen(false)}
+                      className="absolute top-4 start-4 text-neutral-400 hover:text-white p-2 rounded-lg hover:bg-white/10 transition-colors"
+                      aria-label="بستن"
+                    >
+                      ✕
+                    </button>
+
+                    <div className="text-center mb-6">
+                      <div className="w-14 h-14 bg-[#38BDF8]/20 border border-[#38BDF8]/40 rounded-2xl mx-auto flex items-center justify-center mb-3 text-[#38BDF8] font-black text-xl">
+                        Dx
+                      </div>
+                      <h3 className="text-xl font-black text-white">
+                        {authMode === 'login' ? 'ورود به حساب Danix.ai' : 'ثبت‌نام در پلتفرم Danix.ai'}
+                      </h3>
+                      <p className="text-xs text-neutral-400 mt-1">
+                        {authMode === 'login' ? 'به محیط یادگیری هوش مصنوعی و پایتون خوش برگشتی!' : 'ساخت حساب کاربری برای ذخیره پیشرفت و پروژه‌ها'}
+                      </p>
+                    </div>
+
+                    <div className="flex bg-[#8B5CF6]/20 p-1 rounded-xl mb-5">
+                      <button 
+                        type="button"
+                        onClick={() => setAuthMode('login')}
+                        className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all ${authMode === 'login' ? 'bg-[#38BDF8] text-[#0F172A] shadow' : 'text-neutral-300 hover:text-white'}`}
+                      >
+                        ورود
+                      </button>
+                      <button 
+                        type="button"
+                        onClick={() => setAuthMode('register')}
+                        className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all ${authMode === 'register' ? 'bg-[#38BDF8] text-[#0F172A] shadow' : 'text-neutral-300 hover:text-white'}`}
+                      >
+                        ثبت‌نام
+                      </button>
+                    </div>
+
+                    <form 
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        setIsLoggedIn(true);
+                        setAuthModalOpen(false);
+                        showToast(authMode === 'login' ? 'با موفقیت وارد شدید!' : 'حساب کاربری شما با موفقیت ساخته شد!');
+                      }}
+                      className="space-y-4"
+                    >
+                      {authMode === 'register' && (
+                        <div>
+                          <label className="block text-xs font-bold text-neutral-300 mb-1.5">نام و نام خانوادگی</label>
+                          <input 
+                            type="text" 
+                            required
+                            value={authName}
+                            onChange={(e) => setAuthName(e.target.value)}
+                            placeholder="مثال: آریا رادمنش"
+                            className="w-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/30 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-[#38BDF8]"
+                          />
+                        </div>
+                      )}
+
+                      <div>
+                        <label className="block text-xs font-bold text-neutral-300 mb-1.5">ایمیل یا شماره موبایل</label>
+                        <input 
+                          type="text" 
+                          required
+                          value={authEmail}
+                          onChange={(e) => setAuthEmail(e.target.value)}
+                          placeholder="aria@example.com"
+                          className="w-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/30 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-[#38BDF8]"
+                          dir="ltr"
+                        />
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold text-neutral-300 mb-1.5">رمز عبور</label>
+                        <input 
+                          type="password" 
+                          required
+                          value={authPassword}
+                          onChange={(e) => setAuthPassword(e.target.value)}
+                          placeholder="••••••••"
+                          className="w-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/30 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-[#38BDF8]"
+                          dir="ltr"
+                        />
+                      </div>
+
+                      {isLoggedIn && authMode === 'login' && (
+                        <div className="flex items-center justify-between text-xs text-neutral-400">
+                          <label className="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox" defaultChecked className="rounded accent-[#38BDF8]" />
+                            <span>مرا به خاطر بسپار</span>
+                          </label>
+                          <a href="#forgot" onClick={(e) => { e.preventDefault(); showToast('لینک بازیابی رمز عبور ارسال شد'); }} className="text-[#38BDF8] hover:underline">فراموشی رمز عبور؟</a>
+                        </div>
+                      )}
+
+                      <button 
+                        type="submit"
+                        className="w-full mt-2 bg-[#38BDF8] hover:bg-[#38BDF8]/90 text-[#0F172A] font-bold py-3.5 px-4 rounded-xl transition-all shadow-lg text-sm"
+                      >
+                        {authMode === 'login' ? 'ورود به حساب کاربری' : 'تکمیل ثبت‌نام و شروع یادگیری'}
+                      </button>
+                    </form>
+
+                    {isLoggedIn && (
+                      <div className="mt-4 pt-4 border-t border-white/10 flex items-center justify-between">
+                        <span className="text-xs text-neutral-400">وضعیت: <span className="text-emerald-400 font-semibold">متصل به حساب</span></span>
+                        <button 
+                          type="button"
+                          onClick={() => {
+                            setIsLoggedIn(false);
+                            setAuthModalOpen(false);
+                            showToast('از حساب کاربری خارج شدید');
+                          }}
+                          className="text-xs text-red-400 hover:text-red-300 font-semibold"
+                        >
+                          خروج از حساب
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
 
