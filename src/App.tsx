@@ -264,15 +264,9 @@ export default function App() {
               <button 
                 type="button"
                 onClick={() => setAuthModalOpen(true)}
-                className="flex items-center gap-2.5 bg-[#38BDF8]/20 border border-[#38BDF8]/40 hover:bg-[#38BDF8]/30 px-3.5 py-2 rounded-2xl cursor-pointer transition-all text-white font-medium text-sm shadow-sm"
+                className="flex items-center gap-2 bg-[#38BDF8] hover:bg-[#38BDF8]/90 text-[#0F172A] px-4 py-2.5 rounded-2xl font-bold text-sm shadow-md transition-all cursor-pointer"
               >
-                <div className="w-8 h-8 rounded-xl bg-[#38BDF8] text-[#0F172A] font-black flex items-center justify-center text-xs">
-                  {isLoggedIn ? user.name.charAt(0) : 'ورود'}
-                </div>
-                <div className="hidden sm:block text-start">
-                  <p className="text-xs font-bold text-white leading-tight">{isLoggedIn ? user.name : 'حساب کاربری'}</p>
-                  <p className="text-[10px] text-[#38BDF8] font-semibold">{isLoggedIn ? user.rank : 'ورود / ثبت‌نام'}</p>
-                </div>
+                <span>ورود و ثبت‌نام</span>
               </button>
 
               {authModalOpen && (
