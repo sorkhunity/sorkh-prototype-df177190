@@ -245,22 +245,8 @@ export default function App() {
             </button>
           </nav>
 
-          {/* User Profile Summary & XP Badge */}
-          <div className="flex items-center gap-3">
-            <div className="hidden lg:flex items-center gap-2 bg-[#38BDF8]/30 border border-white/10 px-3.5 py-2 rounded-2xl">
-              <div className="flex items-center gap-1.5 text-[#38BDF8] font-extrabold text-sm">
-                <Award className="w-4 h-4 text-[#38BDF8] fill-[#38BDF8]" />
-                <span>{user.xp} XP</span>
-              </div>
-              <div className="w-px h-4 bg-white/20 mx-1" />
-              <div className="flex items-center gap-1.5 text-[#38BDF8] font-extrabold text-sm">
-                <Flame className="w-4 h-4 text-[#38BDF8] fill-[#38BDF8] animate-pulse" />
-                <span>{user.streak} روز</span>
-              </div>
-            </div>
-
-            {/* Auth / Login Register Panel */}
-            <div className="relative">
+          {/* Auth / Login Register Panel */}
+          <div className="relative">
               <button 
                 type="button"
                 onClick={() => setAuthModalOpen(true)}
