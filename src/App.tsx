@@ -45,6 +45,7 @@ export default function App() {
   const [authName, setAuthName] = useState('');
   const [isLoggedIn, setIsLoggedIn] = useState(true);
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'yearly'>('monthly');
+  const [selectedPlanForCheckout, setSelectedPlanForCheckout] = useState<string | null>(null);
   const [paymentState, setPaymentState] = useState<'idle' | 'processing' | 'success' | 'error'>('idle');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
