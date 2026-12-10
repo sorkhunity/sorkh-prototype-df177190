@@ -385,7 +385,6 @@ export default function App() {
             </div>
           </div>
 
-        </div>
 
         {/* Mobile Navigation Bar */}
         <div className="md:hidden flex items-center justify-around bg-[#0F172A] border-t border-white/10 py-2 px-3 overflow-x-auto">
