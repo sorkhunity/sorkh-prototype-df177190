@@ -449,7 +449,7 @@ export default function App() {
               <div className="relative z-10 max-w-2xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-[#38BDF8] text-[#0F172A] px-3.5 py-1.5 rounded-full text-xs font-extrabold shadow-md">
                   <Zap className="w-4 h-4 fill-white" />
-                  <span>خوش آمدید، آریا! آماده ساخت ربات هوش مصنوعی جدید؟</span>
+                  <span>خوش اومدید به Danix.ai</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-black text-white leading-tight">
                   مسیر جذاب یادگیری هوش مصنوعی و پایتون
