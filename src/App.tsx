@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { INITIAL_USER, INITIAL_COURSES, INITIAL_LESSONS, INITIAL_BADGES, PRICING_PLANS } from './lib/data';
 import { UserProfile, Course, Lesson, Badge, ChatMessage } from './lib/types';
+import userPhoto_b44003af23b7f54e07b374_1 from "./assets/user-image-9a7ea26426b44003af23b7f54e07b374-1";
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<'dashboard' | 'catalog' | 'player' | 'ide' | 'bot' | 'pricing'>('dashboard');
@@ -159,9 +160,7 @@ export default function App() {
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigateTo('dashboard')}>
             <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#4F46E5] to-[#F43F5E] p-0.5 shadow-lg shadow-[#1E1B4B]/50 flex items-center justify-center">
-              <div className="w-full h-full bg-[#1E1B4B] rounded-[14px] flex items-center justify-center">
-                <span className="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-[#F43F5E]">Dx</span>
-              </div>
+              <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Image" className="w-full h-full rounded-[14px] object-contain" />
             </div>
             <div>
               <div className="flex items-center gap-2">
@@ -842,8 +841,8 @@ export default function App() {
             <div className="bg-[#4F46E5]/40 px-6 py-5 border-b border-white/10 flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#F43F5E] to-[#4F46E5] p-0.5 shadow-lg flex items-center justify-center">
-                  <div className="w-full h-full bg-[#1E1B4B] rounded-[14px] flex items-center justify-center">
-                    <Bot className="w-6 h-6 text-[#F43F5E]" />
+                  <div className="w-full h-full bg-[#1E1B4B] rounded-[14px] flex items-center justify-center overflow-hidden">
+                    <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Danix AI Logo" className="w-full h-full object-cover" />
                   </div>
                 </div>
                 <div>
