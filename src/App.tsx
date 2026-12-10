@@ -160,7 +160,7 @@ export default function App() {
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigateTo('dashboard')}>
             <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#4F46E5] to-[#F43F5E] p-0.5 shadow-lg shadow-[#1E1B4B]/50 flex items-center justify-center">
-              <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Image" className="w-full h-full rounded-[14px] object-contain" />
+              <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Image" className="w-full h-full rounded-full object-contain" />
             </div>
             <div>
               <div className="flex items-center gap-2">
