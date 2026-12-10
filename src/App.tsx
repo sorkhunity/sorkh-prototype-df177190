@@ -1,3 +1,4 @@
+import OrganizationServices from "./components/OrganizationServices";
 import React, { useState, useEffect } from 'react';
 import { 
   BookOpen, Terminal, Bot, LayoutDashboard, CreditCard, Award, Flame, 
@@ -318,7 +319,8 @@ export default function App() {
             <span>اشتراک</span>
           </button>
         </div>
-      </header>
+      <OrganizationServices business={"پلتفرم آموزش هوش مصنوعی، معرفی ابزارهای"} />
+</header>
 
       {/* Main Content Area */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
