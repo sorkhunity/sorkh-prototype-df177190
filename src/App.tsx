@@ -40,6 +40,14 @@ export default function App() {
   // Pricing & Checkout modal state
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [authMode, setAuthMode] = useState<'login' | 'register'>('login');
+  const [fullName, setFullName] = useState('آریا رادمنش');
+  const [age, setAge] = useState<number>(18);
+  const [emailOrPhone, setEmailOrPhone] = useState('arya@example.com');
+  const [password, setPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [placementStep, setPlacementStep] = useState<number>(0); // 0 = not started, 1..7 = questions, 8 = done
+  const [placementAnswers, setPlacementAnswers] = useState<number[]>([-1,-1,-1,-1,-1,-1,-1]);
+  const [placementScore, setPlacementScore] = useState<number>(0);
   const [authEmail, setAuthEmail] = useState('');
   const [authPassword, setAuthPassword] = useState('');
   const [authUsername, setAuthUsername] = useState('');
