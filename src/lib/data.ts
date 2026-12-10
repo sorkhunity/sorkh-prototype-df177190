@@ -167,7 +167,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'پشتیبانی انجمن کاربران',
       'گواهی پایان دوره دیجیتال'
     ],
-    color: 'border-[#1E1B4B]/40'
+    color: 'border-[#0F172A]/40'
   },
   {
     id: 'silver',
@@ -184,7 +184,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'جلسات رفع اشکال زنده ماهانه',
       'بج‌های انحصاری گیمیفیکیشن'
     ],
-    color: 'border-[#4F46E5] shadow-lg shadow-[#1E1B4B]/30'
+    color: 'border-[#38BDF8] shadow-lg shadow-[#0F172A]/30'
   },
   {
     id: 'gold',
@@ -200,6 +200,6 @@ export const PRICING_PLANS: PricingPlan[] = [
       'پروژه‌های واقعی استخدام و کارآموزی',
       'مشاوره مسیر شغلی هوش مصنوعی'
     ],
-    color: 'border-[#4F46E5]/40'
+    color: 'border-[#38BDF8]/40'
   }
 ];

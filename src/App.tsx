@@ -143,39 +143,39 @@ export default function App() {
   const courseLessons = lessons.filter(l => l.courseId === selectedCourseId);
 
   return (
-    <div className="min-h-screen bg-[#1E1B4B] text-neutral-100 font-sans selection:bg-[#F43F5E] selection:text-white" dir="rtl">
+    <div className="min-h-screen bg-[#0F172A] text-neutral-100 font-sans selection:bg-[#38BDF8] selection:text-white" dir="rtl">
       
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="fixed top-5 left-1/2 -translate-x-1/2 z-50 bg-[#4F46E5] text-white px-5 py-3 rounded-2xl shadow-2xl border border-white/20 flex items-center gap-3 animate-bounce">
-          <Sparkles className="w-5 h-5 text-[#F43F5E]" />
+        <div className="fixed top-5 left-1/2 -translate-x-1/2 z-50 bg-[#38BDF8] text-[#0F172A] px-5 py-3 rounded-2xl shadow-2xl border border-white/20 flex items-center gap-3 animate-bounce">
+          <Sparkles className="w-5 h-5 text-[#38BDF8]" />
           <span className="font-medium text-sm">{toastMessage}</span>
         </div>
       )}
 
       {/* Header / Navbar */}
-      <header className="sticky top-0 z-40 bg-[#1E1B4B]/95 backdrop-blur-md border-b border-white/10 shadow-lg">
+      <header className="sticky top-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-b border-white/10 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigateTo('dashboard')}>
-            <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Image" className="w-12 h-12 rounded-full object-contain shadow-lg shadow-[#1E1B4B]/50" />
+            <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Image" className="w-12 h-12 rounded-full object-contain shadow-lg shadow-[#0F172A]/50" />
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-xl font-black tracking-tight text-white">Danix<span className="text-[#F43F5E]">.ai</span></h1>
-                <span className="text-[10px] bg-[#F43F5E]/20 text-[#1E1B4B] border border-[#F43F5E]/40 px-2 py-0.5 rounded-full font-bold">نسخه نوجوانان</span>
+                <h1 className="text-xl font-black tracking-tight text-white">Danix<span className="text-[#38BDF8]">.ai</span></h1>
+                <span className="text-[10px] bg-[#38BDF8]/20 text-[#0F172A] border border-[#38BDF8]/40 px-2 py-0.5 rounded-full font-bold">نسخه نوجوانان</span>
               </div>
               <p className="text-xs text-neutral-400 font-medium">آکادمی هوش مصنوعی و پایتون</p>
             </div>
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-1 bg-[#4F46E5]/20 p-1.5 rounded-2xl border border-white/10">
+          <nav className="hidden md:flex items-center gap-1 bg-[#38BDF8]/20 p-1.5 rounded-2xl border border-white/10">
             <button
               onClick={() => navigateTo('dashboard')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'dashboard' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -186,7 +186,7 @@ export default function App() {
               onClick={() => navigateTo('catalog')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'catalog' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -197,7 +197,7 @@ export default function App() {
               onClick={() => navigateTo('player')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'player' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -208,7 +208,7 @@ export default function App() {
               onClick={() => navigateTo('ide')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'ide' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -219,7 +219,7 @@ export default function App() {
               onClick={() => navigateTo('bot')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'bot' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -230,7 +230,7 @@ export default function App() {
               onClick={() => navigateTo('pricing')}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                 activeTab === 'pricing' 
-                  ? 'bg-[#4F46E5] text-white shadow-md' 
+                  ? 'bg-[#38BDF8] text-[#0F172A] shadow-md' 
                   : 'text-neutral-300 hover:text-white hover:bg-white/5'
               }`}
             >
@@ -241,30 +241,30 @@ export default function App() {
 
           {/* User Profile Summary & XP Badge */}
           <div className="flex items-center gap-3">
-            <div className="hidden lg:flex items-center gap-2 bg-[#4F46E5]/30 border border-white/10 px-3.5 py-2 rounded-2xl">
-              <div className="flex items-center gap-1.5 text-[#F43F5E] font-extrabold text-sm">
-                <Award className="w-4 h-4 text-[#F43F5E] fill-[#F43F5E]" />
+            <div className="hidden lg:flex items-center gap-2 bg-[#38BDF8]/30 border border-white/10 px-3.5 py-2 rounded-2xl">
+              <div className="flex items-center gap-1.5 text-[#38BDF8] font-extrabold text-sm">
+                <Award className="w-4 h-4 text-[#38BDF8] fill-[#38BDF8]" />
                 <span>{user.xp} XP</span>
               </div>
               <div className="w-px h-4 bg-white/20 mx-1" />
-              <div className="flex items-center gap-1.5 text-[#F43F5E] font-extrabold text-sm">
-                <Flame className="w-4 h-4 text-[#4F46E5] fill-[#4F46E5] animate-pulse" />
+              <div className="flex items-center gap-1.5 text-[#38BDF8] font-extrabold text-sm">
+                <Flame className="w-4 h-4 text-[#38BDF8] fill-[#38BDF8] animate-pulse" />
                 <span>{user.streak} روز</span>
               </div>
             </div>
 
             <div 
-              className="flex items-center gap-3 bg-[#4F46E5]/40 border border-white/15 px-3 py-1.5 rounded-2xl cursor-pointer hover:bg-[#4F46E5]/60 transition-all"
+              className="flex items-center gap-3 bg-[#38BDF8]/40 border border-white/15 px-3 py-1.5 rounded-2xl cursor-pointer hover:bg-[#38BDF8]/60 transition-all"
               onClick={() => navigateTo('dashboard')}
             >
               <img 
                 src={user.avatar} 
                 alt={user.name} 
-                className="w-10 h-10 rounded-xl object-cover border-2 border-[#F43F5E]" 
+                className="w-10 h-10 rounded-xl object-cover border-2 border-[#38BDF8]" 
               />
               <div className="hidden sm:block text-start">
                 <p className="text-sm font-bold text-white">{user.name}</p>
-                <p className="text-[11px] text-[#F43F5E] font-semibold">{user.rank}</p>
+                <p className="text-[11px] text-[#38BDF8] font-semibold">{user.rank}</p>
               </div>
             </div>
           </div>
@@ -272,45 +272,45 @@ export default function App() {
         </div>
 
         {/* Mobile Navigation Bar */}
-        <div className="md:hidden flex items-center justify-around bg-[#1E1B4B] border-t border-white/10 py-2 px-3 overflow-x-auto">
+        <div className="md:hidden flex items-center justify-around bg-[#0F172A] border-t border-white/10 py-2 px-3 overflow-x-auto">
           <button 
             onClick={() => navigateTo('dashboard')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'dashboard' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'dashboard' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <LayoutDashboard className="w-5 h-5" />
             <span>داشبورد</span>
           </button>
           <button 
             onClick={() => navigateTo('catalog')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'catalog' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'catalog' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <BookOpen className="w-5 h-5" />
             <span>دوره‌ها</span>
           </button>
           <button 
             onClick={() => navigateTo('player')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'player' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'player' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <Play className="w-5 h-5" />
             <span>درس</span>
           </button>
           <button 
             onClick={() => navigateTo('ide')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'ide' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'ide' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <Terminal className="w-5 h-5" />
             <span>کلود آیدی</span>
           </button>
           <button 
             onClick={() => navigateTo('bot')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'bot' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'bot' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <Bot className="w-5 h-5" />
             <span>DanixBot</span>
           </button>
           <button 
             onClick={() => navigateTo('pricing')}
-            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'pricing' ? 'text-[#1E1B4B] bg-[#4F46E5]/30' : 'text-neutral-400'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-xl text-xs font-bold ${activeTab === 'pricing' ? 'text-[#0F172A] bg-[#38BDF8]/30' : 'text-neutral-400'}`}
           >
             <CreditCard className="w-5 h-5" />
             <span>اشتراک</span>
@@ -327,12 +327,12 @@ export default function App() {
           <div className="space-y-8 animate-fadeIn">
             
             {/* Welcome Banner */}
-            <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#4F46E5] to-[#4F46E5] p-8 sm:p-10 border border-white/15 shadow-2xl">
+            <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#38BDF8] to-[#38BDF8] p-8 sm:p-10 border border-white/15 shadow-2xl">
               <div className="absolute -left-10 -bottom-10 opacity-20 pointer-events-none">
-                <Sparkles className="w-64 h-64 text-[#F43F5E]" />
+                <Sparkles className="w-64 h-64 text-[#38BDF8]" />
               </div>
               <div className="relative z-10 max-w-2xl space-y-4">
-                <div className="inline-flex items-center gap-2 bg-[#F43F5E] text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold shadow-md">
+                <div className="inline-flex items-center gap-2 bg-[#38BDF8] text-[#0F172A] px-3.5 py-1.5 rounded-full text-xs font-extrabold shadow-md">
                   <Zap className="w-4 h-4 fill-white" />
                   <span>خوش آمدید، آریا! آماده ساخت ربات هوش مصنوعی جدید؟</span>
                 </div>
@@ -345,7 +345,7 @@ export default function App() {
                 <div className="pt-2 flex flex-wrap gap-4">
                   <button
                     onClick={() => navigateTo('player', 'ai-bot-maker', 'l-3')}
-                    className="bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-extrabold px-6 py-3.5 rounded-2xl shadow-lg transition-all flex items-center gap-2 group"
+                    className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold px-6 py-3.5 rounded-2xl shadow-lg transition-all flex items-center gap-2 group"
                   >
                     <Play className="w-5 h-5 fill-white group-hover:scale-110 transition-transform" />
                     <span>ادامه یادگیری: درس سوم</span>
@@ -354,7 +354,7 @@ export default function App() {
                     onClick={() => navigateTo('ide')}
                     className="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-6 py-3.5 rounded-2xl transition-all flex items-center gap-2"
                   >
-                    <Terminal className="w-5 h-5 text-[#F43F5E]" />
+                    <Terminal className="w-5 h-5 text-[#38BDF8]" />
                     <span>ورود به کلود آیدی پایتون</span>
                   </button>
                 </div>
@@ -364,59 +364,59 @@ export default function App() {
             {/* KPI Stats Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               
-              <div className="bg-[#4F46E5]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
+              <div className="bg-[#38BDF8]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-bold text-neutral-300">امتیاز کل (XP)</span>
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F46E5]/20 text-[#1E1B4B] flex items-center justify-center font-bold">
-                    <Award className="w-5 h-5 fill-[#F43F5E]" />
+                  <div className="w-10 h-10 rounded-2xl bg-[#38BDF8]/20 text-[#0F172A] flex items-center justify-center font-bold">
+                    <Award className="w-5 h-5 fill-[#38BDF8]" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-black text-white">{user.xp}</span>
-                  <span className="text-xs text-[#F43F5E] font-bold">+۱۵۰ این هفته</span>
+                  <span className="text-xs text-[#38BDF8] font-bold">+۱۵۰ این هفته</span>
                 </div>
                 <p className="text-xs text-neutral-400">۱۰۵ امتیاز تا رسیدن به رتبه ۳ کل</p>
               </div>
 
-              <div className="bg-[#4F46E5]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
+              <div className="bg-[#38BDF8]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-bold text-neutral-300">استریک یادگیری</span>
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F46E5]/20 text-[#1E1B4B] flex items-center justify-center font-bold">
-                    <Flame className="w-5 h-5 fill-[#4F46E5]" />
+                  <div className="w-10 h-10 rounded-2xl bg-[#38BDF8]/20 text-[#0F172A] flex items-center justify-center font-bold">
+                    <Flame className="w-5 h-5 fill-[#38BDF8]" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-black text-white">{user.streak} روز</span>
-                  <span className="text-xs text-[#F43F5E] font-bold">عالی!</span>
+                  <span className="text-xs text-[#38BDF8] font-bold">عالی!</span>
                 </div>
                 <p className="text-xs text-neutral-400">هر روز کد بزن تا استریک حفظ شود</p>
               </div>
 
-              <div className="bg-[#4F46E5]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
+              <div className="bg-[#38BDF8]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-bold text-neutral-300">دوره‌های فعال</span>
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F46E5]/20 text-[#1E1B4B] flex items-center justify-center font-bold">
+                  <div className="w-10 h-10 rounded-2xl bg-[#38BDF8]/20 text-[#0F172A] flex items-center justify-center font-bold">
                     <BookOpen className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-black text-white">۲ دوره</span>
-                  <span className="text-xs text-[#F43F5E] font-bold">در حال پیشرفت</span>
+                  <span className="text-xs text-[#38BDF8] font-bold">در حال پیشرفت</span>
                 </div>
                 <p className="text-xs text-neutral-400">ساخت ربات هوش مصنوعی (۶۵٪)</p>
               </div>
 
-              <div className="bg-[#4F46E5]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
+              <div className="bg-[#38BDF8]/25 border border-white/10 p-6 rounded-3xl shadow-lg space-y-3 relative overflow-hidden">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-bold text-neutral-300">اشتراک فعلی</span>
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F46E5]/20 text-[#1E1B4B] flex items-center justify-center font-bold">
+                  <div className="w-10 h-10 rounded-2xl bg-[#38BDF8]/20 text-[#0F172A] flex items-center justify-center font-bold">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-2xl font-black text-[#F43F5E]">نقره‌ای VIP</span>
+                  <span className="text-2xl font-black text-[#38BDF8]">نقره‌ای VIP</span>
                 </div>
-                <p className="text-xs text-neutral-400 cursor-pointer text-[#F43F5E] hover:underline" onClick={() => navigateTo('pricing')}>
+                <p className="text-xs text-neutral-400 cursor-pointer text-[#38BDF8] hover:underline" onClick={() => navigateTo('pricing')}>
                   ارتقا به طلایی &larr;
                 </p>
               </div>
@@ -427,16 +427,16 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               
               {/* Active Course Card */}
-              <div className="lg:col-span-2 bg-[#4F46E5]/20 border border-white/10 p-6 sm:p-8 rounded-3xl space-y-6">
+              <div className="lg:col-span-2 bg-[#38BDF8]/20 border border-white/10 p-6 sm:p-8 rounded-3xl space-y-6">
                 <div className="flex items-center justify-between">
                   <h3 className="text-xl font-black text-white flex items-center gap-2">
-                    <TrendingUp className="w-5 h-5 text-[#F43F5E]" />
+                    <TrendingUp className="w-5 h-5 text-[#38BDF8]" />
                     <span>آخرین دوره در حال یادگیری</span>
                   </h3>
-                  <span className="text-xs bg-[#4F46E5]/30 text-[#1E1B4B] px-3 py-1 rounded-full font-bold">هوش مصنوعی و رباتیک</span>
+                  <span className="text-xs bg-[#38BDF8]/30 text-[#0F172A] px-3 py-1 rounded-full font-bold">هوش مصنوعی و رباتیک</span>
                 </div>
 
-                <div className="bg-[#1E1B4B] border border-white/10 p-5 rounded-2xl flex flex-col sm:flex-row gap-5 items-center">
+                <div className="bg-[#0F172A] border border-white/10 p-5 rounded-2xl flex flex-col sm:flex-row gap-5 items-center">
                   <img 
                     src={courses[0].coverUrl} 
                     alt={courses[0].title} 
@@ -449,10 +449,10 @@ export default function App() {
                     <div className="space-y-1.5">
                       <div className="flex justify-between text-xs font-bold">
                         <span className="text-neutral-400">پیشرفت کل دوره</span>
-                        <span className="text-[#F43F5E]">۶۵٪ تکمیل شده</span>
+                        <span className="text-[#38BDF8]">۶۵٪ تکمیل شده</span>
                       </div>
                       <div className="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
-                        <div className="h-full bg-gradient-to-r from-[#4F46E5] to-[#F43F5E] rounded-full" style={{ width: '65%' }} />
+                        <div className="h-full bg-gradient-to-r from-[#38BDF8] to-[#38BDF8] rounded-full" style={{ width: '65%' }} />
                       </div>
                     </div>
                   </div>
@@ -462,7 +462,7 @@ export default function App() {
                   <span className="text-xs text-neutral-400">مدرس: دکتر سینا مرادی • ۱۲ درس (۸ درس باقی‌مانده)</span>
                   <button
                     onClick={() => navigateTo('player', 'ai-bot-maker', 'l-3')}
-                    className="bg-[#4F46E5] hover:bg-[#4F46E5] text-white text-sm font-extrabold px-5 py-2.5 rounded-xl shadow-md transition-all flex items-center gap-2"
+                    className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] text-sm font-extrabold px-5 py-2.5 rounded-xl shadow-md transition-all flex items-center gap-2"
                   >
                     <span>ادامه درس ۳</span>
                     <ChevronLeft className="w-4 h-4" />
@@ -471,10 +471,10 @@ export default function App() {
               </div>
 
               {/* Badges & Achievements */}
-              <div className="bg-[#4F46E5]/20 border border-white/10 p-6 sm:p-8 rounded-3xl space-y-6">
+              <div className="bg-[#38BDF8]/20 border border-white/10 p-6 sm:p-8 rounded-3xl space-y-6">
                 <div className="flex items-center justify-between">
                   <h3 className="text-xl font-black text-white flex items-center gap-2">
-                    <Award className="w-5 h-5 text-[#F43F5E]" />
+                    <Award className="w-5 h-5 text-[#38BDF8]" />
                     <span>بج‌ها و دستاوردها</span>
                   </h3>
                   <span className="text-xs text-neutral-400 font-bold">۲ از ۴ باز شده</span>
@@ -486,7 +486,7 @@ export default function App() {
                       key={badge.id}
                       className={`p-4 rounded-2xl border flex flex-col items-center text-center gap-2 transition-all ${
                         badge.unlocked 
-                          ? 'bg-[#4F46E5]/40 border-[#4F46E5]/40 shadow-md' 
+                          ? 'bg-[#38BDF8]/40 border-[#38BDF8]/40 shadow-md' 
                           : 'bg-white/5 border-white/5 opacity-50 grayscale'
                       }`}
                     >
@@ -508,15 +508,15 @@ export default function App() {
           <div className="space-y-8 animate-fadeIn">
             
             {/* Catalog Header */}
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-[#4F46E5]/20 p-8 rounded-3xl border border-white/10">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-[#38BDF8]/20 p-8 rounded-3xl border border-white/10">
               <div className="space-y-2">
-                <span className="text-xs bg-[#F43F5E]/20 text-[#1E1B4B] px-3 py-1 rounded-full font-bold">کاتالوگ دوره‌های تخصصی</span>
+                <span className="text-xs bg-[#38BDF8]/20 text-[#0F172A] px-3 py-1 rounded-full font-bold">کاتالوگ دوره‌های تخصصی</span>
                 <h2 className="text-3xl font-black text-white">یادگیری هوش مصنوعی و کدنویسی پایتون برای نوجوانان</h2>
                 <p className="text-neutral-300 text-sm">از ساخت ربات دیسکورد و تلگرام تا بازی‌سازی و پرامپت مهندسی پیشرفته.</p>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-xs text-neutral-400 font-bold">دسته‌بندی:</span>
-                <select className="bg-[#1E1B4B] border border-white/20 text-white px-4 py-2.5 rounded-xl text-sm font-bold focus:outline-none focus:border-[#F43F5E]">
+                <select className="bg-[#0F172A] border border-white/20 text-white px-4 py-2.5 rounded-xl text-sm font-bold focus:outline-none focus:border-[#38BDF8]">
                   <option>همه دوره‌ها</option>
                   <option>هوش مصنوعی و رباتیک</option>
                   <option>بازی‌سازی</option>
@@ -530,7 +530,7 @@ export default function App() {
               {courses.map(course => (
                 <div 
                   key={course.id}
-                  className="bg-[#4F46E5]/20 border border-white/10 rounded-3xl overflow-hidden hover:border-[#F43F5E]/50 transition-all flex flex-col group shadow-lg"
+                  className="bg-[#38BDF8]/20 border border-white/10 rounded-3xl overflow-hidden hover:border-[#38BDF8]/50 transition-all flex flex-col group shadow-lg"
                 >
                   <div className="relative h-48 overflow-hidden">
                     <img 
@@ -538,23 +538,23 @@ export default function App() {
                       alt={course.title} 
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#1E1B4B] via-transparent to-transparent opacity-80" />
-                    <span className="absolute top-3 right-3 bg-[#1E1B4B]/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-transparent to-transparent opacity-80" />
+                    <span className="absolute top-3 right-3 bg-[#0F172A]/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">
                       {course.level}
                     </span>
-                    <span className="absolute top-3 left-3 bg-[#F43F5E] text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">
+                    <span className="absolute top-3 left-3 bg-[#38BDF8] text-[#0F172A] text-xs font-extrabold px-3 py-1 rounded-full shadow">
                       {course.category}
                     </span>
                   </div>
 
                   <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                     <div className="space-y-2">
-                      <div className="flex items-center gap-1 text-[#F43F5E] text-xs font-bold">
-                        <Star className="w-4 h-4 fill-[#F43F5E]" />
+                      <div className="flex items-center gap-1 text-[#38BDF8] text-xs font-bold">
+                        <Star className="w-4 h-4 fill-[#38BDF8]" />
                         <span>{course.rating}</span>
                         <span className="text-neutral-400 mr-2">({course.instructor})</span>
                       </div>
-                      <h3 className="text-lg font-black text-white group-hover:text-[#F43F5E] transition-colors">
+                      <h3 className="text-lg font-black text-white group-hover:text-[#38BDF8] transition-colors">
                         {course.title}
                       </h3>
                       <p className="text-xs text-neutral-300 line-clamp-2 leading-relaxed">
@@ -565,11 +565,11 @@ export default function App() {
                     <div className="space-y-4 pt-2 border-t border-white/10">
                       <div className="flex items-center justify-between text-xs text-neutral-400 font-semibold">
                         <span className="flex items-center gap-1">
-                          <BookOpen className="w-3.5 h-3.5 text-[#F43F5E]" />
+                          <BookOpen className="w-3.5 h-3.5 text-[#38BDF8]" />
                           {course.lessonsCount} درس
                         </span>
                         <span className="flex items-center gap-1">
-                          <Clock className="w-3.5 h-3.5 text-[#F43F5E]" />
+                          <Clock className="w-3.5 h-3.5 text-[#38BDF8]" />
                           {course.duration}
                         </span>
                       </div>
@@ -578,10 +578,10 @@ export default function App() {
                         <div className="space-y-1">
                           <div className="flex justify-between text-[11px] font-bold">
                             <span className="text-neutral-400">پیشرفت</span>
-                            <span className="text-[#F43F5E]">{course.progress}%</span>
+                            <span className="text-[#38BDF8]">{course.progress}%</span>
                           </div>
                           <div className="w-full h-2 bg-white/10 rounded-full overflow-hidden">
-                            <div className="h-full bg-[#F43F5E] rounded-full" style={{ width: `${course.progress}%` }} />
+                            <div className="h-full bg-[#38BDF8] rounded-full" style={{ width: `${course.progress}%` }} />
                           </div>
                         </div>
                       )}
@@ -591,7 +591,7 @@ export default function App() {
                           setSelectedCourseId(course.id);
                           navigateTo('player', course.id, courseLessons[0]?.id || 'l-1');
                         }}
-                        className="w-full bg-[#4F46E5] hover:bg-[#4F46E5] text-white font-extrabold py-3 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm"
+                        className="w-full bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold py-3 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm"
                       >
                         <Play className="w-4 h-4 fill-white" />
                         <span>{course.progress > 0 ? 'ادامه یادگیری' : 'شروع دوره'}</span>
@@ -613,7 +613,7 @@ export default function App() {
             <div className="lg:col-span-2 space-y-6">
               
               {/* Video Player Box */}
-              <div className="bg-[#1E1B4B] rounded-3xl border border-white/15 overflow-hidden shadow-2xl">
+              <div className="bg-[#0F172A] rounded-3xl border border-white/15 overflow-hidden shadow-2xl">
                 <div className="relative aspect-video bg-black flex items-center justify-center">
                   <video 
                     key={currentLesson.videoUrl}
@@ -628,11 +628,11 @@ export default function App() {
 
                 <div className="p-6 sm:p-8 space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <span className="text-xs bg-[#F43F5E]/20 text-[#1E1B4B] px-3 py-1 rounded-full font-bold">
+                    <span className="text-xs bg-[#38BDF8]/20 text-[#0F172A] px-3 py-1 rounded-full font-bold">
                       {currentCourse.title}
                     </span>
                     <span className="text-xs text-neutral-400 font-bold flex items-center gap-1">
-                      <Clock className="w-4 h-4 text-[#F43F5E]" />
+                      <Clock className="w-4 h-4 text-[#38BDF8]" />
                       مدت ویدیو: {currentLesson.duration}
                     </span>
                   </div>
@@ -649,7 +649,7 @@ export default function App() {
                         }}
                         className={`px-4 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 transition-all ${
                           currentLesson.completed 
-                            ? 'bg-[#4F46E5]/20 text-[#1E1B4B] border border-[#4F46E5]/40' 
+                            ? 'bg-[#38BDF8]/20 text-[#0F172A] border border-[#38BDF8]/40' 
                             : 'bg-white/10 text-white hover:bg-white/20'
                         }`}
                       >
@@ -663,7 +663,7 @@ export default function App() {
                         setCodeContent(currentLesson.starterCode);
                         navigateTo('ide');
                       }}
-                      className="bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-extrabold px-6 py-2.5 rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm"
+                      className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold px-6 py-2.5 rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm"
                     >
                       <Terminal className="w-5 h-5" />
                       <span>انتقال به کلود آیدی و تمرین</span>
@@ -675,13 +675,13 @@ export default function App() {
             </div>
 
             {/* Sidebar Lessons List */}
-            <div className="bg-[#4F46E5]/20 border border-white/10 p-6 rounded-3xl space-y-6 h-fit">
+            <div className="bg-[#38BDF8]/20 border border-white/10 p-6 rounded-3xl space-y-6 h-fit">
               <div className="flex items-center justify-between">
                 <h3 className="text-lg font-black text-white flex items-center gap-2">
-                  <BookOpen className="w-5 h-5 text-[#F43F5E]" />
+                  <BookOpen className="w-5 h-5 text-[#38BDF8]" />
                   <span>سرفصل‌های دوره</span>
                 </h3>
-                <span className="text-xs bg-[#1E1B4B] text-[#F43F5E] px-3 py-1 rounded-full font-bold">
+                <span className="text-xs bg-[#0F172A] text-[#38BDF8] px-3 py-1 rounded-full font-bold">
                   {courseLessons.filter(l => l.completed).length} از {courseLessons.length}
                 </span>
               </div>
@@ -696,12 +696,12 @@ export default function App() {
                     }}
                     className={`p-4 rounded-2xl border transition-all cursor-pointer flex items-start gap-3 ${
                       selectedLessonId === lesson.id 
-                        ? 'bg-[#4F46E5] border-white/30 shadow-lg' 
-                        : 'bg-[#1E1B4B]/70 border-white/10 hover:bg-[#1E1B4B]'
+                        ? 'bg-[#38BDF8] border-white/30 shadow-lg' 
+                        : 'bg-[#0F172A]/70 border-white/10 hover:bg-[#0F172A]'
                     }`}
                   >
                     <div className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 ${
-                      lesson.completed ? 'bg-[#4F46E5] text-white' : 'bg-white/10 text-neutral-300'
+                      lesson.completed ? 'bg-[#38BDF8] text-[#0F172A]' : 'bg-white/10 text-neutral-300'
                     }`}>
                       {lesson.completed ? <Check className="w-4 h-4" /> : idx + 1}
                     </div>
@@ -713,13 +713,13 @@ export default function App() {
                 ))}
               </div>
 
-              <div className="p-4 rounded-2xl bg-[#1E1B4B] border border-white/10 space-y-3 text-center">
-                <Bot className="w-8 h-8 text-[#F43F5E] mx-auto animate-bounce" />
+              <div className="p-4 rounded-2xl bg-[#0F172A] border border-white/10 space-y-3 text-center">
+                <Bot className="w-8 h-8 text-[#38BDF8] mx-auto animate-bounce" />
                 <h4 className="text-sm font-bold text-white">در این درس به مشکل خوردی؟</h4>
                 <p className="text-xs text-neutral-300">از DanixBot بپرس تا خطای کد پایتون‌ات را فوری تحلیل کند.</p>
                 <button
                   onClick={() => navigateTo('bot')}
-                  className="w-full bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-extrabold py-2.5 rounded-xl text-xs shadow transition-all"
+                  className="w-full bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold py-2.5 rounded-xl text-xs shadow transition-all"
                 >
                   پرسش از DanixBot 🤖
                 </button>
@@ -734,15 +734,15 @@ export default function App() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fadeIn">
             
             {/* Left: Code Editor */}
-            <div className="bg-[#1E1B4B] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex flex-col h-[600px]">
+            <div className="bg-[#0F172A] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex flex-col h-[600px]">
               
               {/* IDE Top Bar */}
-              <div className="bg-[#4F46E5]/40 px-6 py-4 border-b border-white/10 flex items-center justify-between">
+              <div className="bg-[#38BDF8]/40 px-6 py-4 border-b border-white/10 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="flex gap-1.5">
-                    <div className="w-3 h-3 rounded-full bg-[#4F46E5]" />
-                    <div className="w-3 h-3 rounded-full bg-[#4F46E5]" />
-                    <div className="w-3 h-3 rounded-full bg-[#4F46E5]" />
+                    <div className="w-3 h-3 rounded-full bg-[#38BDF8]" />
+                    <div className="w-3 h-3 rounded-full bg-[#38BDF8]" />
+                    <div className="w-3 h-3 rounded-full bg-[#38BDF8]" />
                   </div>
                   <span className="text-xs font-bold text-white">main.py (کلود آیدی پایتون)</span>
                 </div>
@@ -756,34 +756,34 @@ export default function App() {
               </div>
 
               {/* Challenge description box */}
-              <div className="bg-[#4F46E5]/20 p-4 border-b border-white/10 space-y-1">
-                <span className="text-[11px] text-[#F43F5E] font-extrabold">چالش تمرینی:</span>
+              <div className="bg-[#38BDF8]/20 p-4 border-b border-white/10 space-y-1">
+                <span className="text-[11px] text-[#38BDF8] font-extrabold">چالش تمرینی:</span>
                 <p className="text-xs text-neutral-200">{currentLesson.challengePrompt}</p>
               </div>
 
               {/* Textarea Code Editor */}
-              <div className="flex-1 relative p-4 bg-[#1E1B4B]">
+              <div className="flex-1 relative p-4 bg-[#0F172A]">
                 <textarea 
                   value={codeContent}
                   onChange={(e) => setCodeContent(e.target.value)}
-                  className="w-full h-full bg-transparent text-[#F43F5E] font-mono text-sm resize-none focus:outline-none leading-relaxed"
+                  className="w-full h-full bg-transparent text-[#38BDF8] font-mono text-sm resize-none focus:outline-none leading-relaxed"
                   dir="ltr"
                   placeholder="# کد پایتون خود را اینجا بنویسید..."
                 />
               </div>
 
               {/* IDE Footer Actions */}
-              <div className="p-4 bg-[#4F46E5]/30 border-t border-white/10 flex items-center justify-between">
+              <div className="p-4 bg-[#38BDF8]/30 border-t border-white/10 flex items-center justify-between">
                 <button
                   onClick={() => setCodeContent(currentLesson.solutionCode)}
-                  className="text-xs text-[#F43F5E] hover:text-[#F43F5E] font-bold underline"
+                  className="text-xs text-[#38BDF8] hover:text-[#38BDF8] font-bold underline"
                 >
                   مشاهده راه حل (Solution)
                 </button>
                 <button
                   onClick={handleRunCode}
                   disabled={isRunning}
-                  className="bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-black px-6 py-3 rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm disabled:opacity-50"
+                  className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-black px-6 py-3 rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm disabled:opacity-50"
                 >
                   <Play className={`w-4 h-4 fill-white ${isRunning ? 'animate-spin' : ''}`} />
                   <span>{isRunning ? 'در حال اجرای کد...' : 'اجرای کد پایتون ⚡'}</span>
@@ -796,31 +796,31 @@ export default function App() {
             <div className="space-y-6 flex flex-col h-[600px]">
               
               {/* Console Output Box */}
-              <div className="bg-[#1E1B4B] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex-1 flex flex-col">
-                <div className="bg-[#4F46E5]/40 px-6 py-4 border-b border-white/10 flex items-center justify-between">
+              <div className="bg-[#0F172A] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex-1 flex flex-col">
+                <div className="bg-[#38BDF8]/40 px-6 py-4 border-b border-white/10 flex items-center justify-between">
                   <span className="text-xs font-bold text-white flex items-center gap-2">
-                    <Terminal className="w-4 h-4 text-[#F43F5E]" />
+                    <Terminal className="w-4 h-4 text-[#38BDF8]" />
                     <span>خروجی ترمینال (Terminal Output)</span>
                   </span>
-                  <span className="text-[10px] bg-[#4F46E5]/20 text-[#1E1B4B] border border-[#4F46E5]/40 px-2.5 py-0.5 rounded-full font-bold">زنده / Python 3.11</span>
+                  <span className="text-[10px] bg-[#38BDF8]/20 text-[#0F172A] border border-[#38BDF8]/40 px-2.5 py-0.5 rounded-full font-bold">زنده / Python 3.11</span>
                 </div>
-                <div className="flex-1 p-6 bg-[#1E1B4B] overflow-y-auto font-mono text-xs text-neutral-200 leading-relaxed whitespace-pre-wrap" dir="ltr">
+                <div className="flex-1 p-6 bg-[#0F172A] overflow-y-auto font-mono text-xs text-neutral-200 leading-relaxed whitespace-pre-wrap" dir="ltr">
                   {consoleOutput}
                 </div>
               </div>
 
               {/* Quick AI Help Box */}
-              <div className="bg-[#4F46E5]/25 border border-white/15 p-6 rounded-3xl flex items-center justify-between gap-4">
+              <div className="bg-[#38BDF8]/25 border border-white/15 p-6 rounded-3xl flex items-center justify-between gap-4">
                 <div className="space-y-1">
                   <h4 className="text-sm font-bold text-white flex items-center gap-2">
-                    <Bot className="w-5 h-5 text-[#F43F5E]" />
+                    <Bot className="w-5 h-5 text-[#38BDF8]" />
                     <span>کدت خطا می‌دهد؟ از DanixBot کمک بگیر</span>
                   </h4>
                   <p className="text-xs text-neutral-300">هوش مصنوعی خطاهای سینتکسی را در کمتر از ۳ ثانیه تحلیل می‌کند.</p>
                 </div>
                 <button
                   onClick={() => navigateTo('bot')}
-                  className="bg-[#4F46E5] hover:bg-[#4F46E5] text-white font-extrabold px-5 py-3 rounded-2xl text-xs shadow transition-all shrink-0"
+                  className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold px-5 py-3 rounded-2xl text-xs shadow transition-all shrink-0"
                 >
                   پرسش از هوش مصنوعی 🤖
                 </button>
@@ -833,29 +833,29 @@ export default function App() {
 
         {/* 5. DANIXBOT AI ASSISTANT VIEW */}
         {activeTab === 'bot' && (
-          <div className="max-w-4xl mx-auto bg-[#1E1B4B] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex flex-col h-[700px] animate-fadeIn">
+          <div className="max-w-4xl mx-auto bg-[#0F172A] border border-white/15 rounded-3xl overflow-hidden shadow-2xl flex flex-col h-[700px] animate-fadeIn">
             
             {/* Chat Header */}
-            <div className="bg-[#4F46E5]/40 px-6 py-5 border-b border-white/10 flex items-center justify-between">
+            <div className="bg-[#38BDF8]/40 px-6 py-5 border-b border-white/10 flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#F43F5E] to-[#4F46E5] p-0.5 shadow-lg flex items-center justify-center">
-                  <div className="w-full h-full bg-[#1E1B4B] rounded-[14px] flex items-center justify-center overflow-hidden">
+                <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#38BDF8] to-[#38BDF8] p-0.5 shadow-lg flex items-center justify-center">
+                  <div className="w-full h-full bg-[#0F172A] rounded-[14px] flex items-center justify-center overflow-hidden">
                     <img src={userPhoto_b44003af23b7f54e07b374_1} alt="Danix AI Logo" className="w-full h-full object-cover" />
                   </div>
                 </div>
                 <div>
                   <h3 className="text-base font-black text-white flex items-center gap-2">
                     <span>دستیار هوشمند DanixBot</span>
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#4F46E5] animate-pulse" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-[#38BDF8] animate-pulse" />
                   </h3>
                   <p className="text-xs text-neutral-300">مربی اختصاصی پایتون و هوش مصنوعی آریا (آنلاین)</p>
                 </div>
               </div>
-              <span className="text-xs bg-[#F43F5E]/20 text-[#1E1B4B] px-3 py-1 rounded-full font-extrabold">بدون محدودیت پرسش</span>
+              <span className="text-xs bg-[#38BDF8]/20 text-[#0F172A] px-3 py-1 rounded-full font-extrabold">بدون محدودیت پرسش</span>
             </div>
 
             {/* Chat Messages Area */}
-            <div className="flex-1 p-6 overflow-y-auto space-y-4 bg-[#1E1B4B]/50">
+            <div className="flex-1 p-6 overflow-y-auto space-y-4 bg-[#0F172A]/50">
               {chatMessages.map(msg => (
                 <div 
                   key={msg.id} 
@@ -863,11 +863,11 @@ export default function App() {
                 >
                   <div className={`max-w-md lg:max-w-xl p-4 rounded-3xl text-sm leading-relaxed ${
                     msg.sender === 'user' 
-                      ? 'bg-[#4F46E5] text-white rounded-br-sm shadow-md' 
-                      : 'bg-[#1E1B4B] border border-white/15 text-neutral-100 rounded-bl-sm shadow-md'
+                      ? 'bg-[#38BDF8] text-[#0F172A] rounded-br-sm shadow-md' 
+                      : 'bg-[#0F172A] border border-white/15 text-neutral-100 rounded-bl-sm shadow-md'
                   }`}>
                     {msg.text}
-                    <div className={`text-[10px] mt-1.5 text-start ${msg.sender === 'user' ? 'text-[#F43F5E]' : 'text-neutral-400'}`}>
+                    <div className={`text-[10px] mt-1.5 text-start ${msg.sender === 'user' ? 'text-[#38BDF8]' : 'text-neutral-400'}`}>
                       {msg.timestamp}
                     </div>
                   </div>
@@ -876,8 +876,8 @@ export default function App() {
 
               {isBotThinking && (
                 <div className="flex justify-start">
-                  <div className="bg-[#1E1B4B] border border-white/15 p-4 rounded-3xl rounded-bl-sm text-xs text-neutral-300 flex items-center gap-2 animate-pulse">
-                    <Bot className="w-4 h-4 text-[#F43F5E]" />
+                  <div className="bg-[#0F172A] border border-white/15 p-4 rounded-3xl rounded-bl-sm text-xs text-neutral-300 flex items-center gap-2 animate-pulse">
+                    <Bot className="w-4 h-4 text-[#38BDF8]" />
                     <span>DanixBot در حال تحلیل کد و نوشتن پاسخ...</span>
                   </div>
                 </div>
@@ -885,18 +885,18 @@ export default function App() {
             </div>
 
             {/* Chat Input Bar */}
-            <form onSubmit={handleSendChat} className="p-4 bg-[#4F46E5]/30 border-t border-white/10 flex items-center gap-3">
+            <form onSubmit={handleSendChat} className="p-4 bg-[#38BDF8]/30 border-t border-white/10 flex items-center gap-3">
               <input 
                 type="text"
                 value={chatInput}
                 onChange={(e) => setChatInput(e.target.value)}
                 placeholder="سوال پایتونی یا خطای کد خود را اینجا بنویسید..."
-                className="flex-1 bg-[#1E1B4B] border border-white/20 px-5 py-3.5 rounded-2xl text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#F43F5E]"
+                className="flex-1 bg-[#0F172A] border border-white/20 px-5 py-3.5 rounded-2xl text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#38BDF8]"
               />
               <button
                 type="submit"
                 disabled={!chatInput.trim() || isBotThinking}
-                className="bg-[#F43F5E] hover:bg-[#4F46E5] text-white p-3.5 rounded-2xl shadow-lg transition-all disabled:opacity-50 flex items-center justify-center shrink-0"
+                className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] p-3.5 rounded-2xl shadow-lg transition-all disabled:opacity-50 flex items-center justify-center shrink-0"
               >
                 <Send className="w-5 h-5" />
               </button>
@@ -910,23 +910,23 @@ export default function App() {
           <div className="space-y-12 animate-fadeIn">
             
             <div className="text-center max-w-2xl mx-auto space-y-4">
-              <span className="text-xs bg-[#F43F5E]/20 text-[#1E1B4B] px-3.5 py-1.5 rounded-full font-extrabold">پلن‌های اشتراک ویژه</span>
+              <span className="text-xs bg-[#38BDF8]/20 text-[#0F172A] px-3.5 py-1.5 rounded-full font-extrabold">پلن‌های اشتراک ویژه</span>
               <h2 className="text-3xl sm:text-4xl font-black text-white">سرمایه‌گذاری روی آینده هوش مصنوعی فرزندتان</h2>
               <p className="text-neutral-300 text-sm">با دسترسی به کلود آیدی پیشرفته، دوره‌های پروژه‌محور و دستیار هوش مصنوعی DanixBot.</p>
               
               {/* Monthly / Yearly Toggle */}
-              <div className="inline-flex items-center gap-2 bg-[#4F46E5]/30 p-1.5 rounded-2xl border border-white/15">
+              <div className="inline-flex items-center gap-2 bg-[#38BDF8]/30 p-1.5 rounded-2xl border border-white/15">
                 <button 
                   onClick={() => setBillingCycle('monthly')}
-                  className={`px-5 py-2 rounded-xl text-xs font-bold transition-all ${billingCycle === 'monthly' ? 'bg-[#4F46E5] text-white shadow' : 'text-neutral-300'}`}
+                  className={`px-5 py-2 rounded-xl text-xs font-bold transition-all ${billingCycle === 'monthly' ? 'bg-[#38BDF8] text-[#0F172A] shadow' : 'text-neutral-300'}`}
                 >
                   پرداخت ماهانه
                 </button>
                 <button 
                   onClick={() => setBillingCycle('yearly')}
-                  className={`px-5 py-2 rounded-xl text-xs font-bold transition-all ${billingCycle === 'yearly' ? 'bg-[#4F46E5] text-white shadow' : 'text-neutral-300'}`}
+                  className={`px-5 py-2 rounded-xl text-xs font-bold transition-all ${billingCycle === 'yearly' ? 'bg-[#38BDF8] text-[#0F172A] shadow' : 'text-neutral-300'}`}
                 >
-                  پرداخت سالانه <span className="text-[#F43F5E] font-extrabold">(۲۰٪ تخفیف)</span>
+                  پرداخت سالانه <span className="text-[#38BDF8] font-extrabold">(۲۰٪ تخفیف)</span>
                 </button>
               </div>
             </div>
@@ -938,10 +938,10 @@ export default function App() {
                 return (
                   <div 
                     key={plan.id}
-                    className={`relative bg-[#4F46E5]/20 border rounded-3xl p-8 flex flex-col justify-between shadow-xl transition-all ${plan.color}`}
+                    className={`relative bg-[#38BDF8]/20 border rounded-3xl p-8 flex flex-col justify-between shadow-xl transition-all ${plan.color}`}
                   >
                     {plan.popular && (
-                      <div className="absolute -top-4 right-1/2 translate-x-1/2 bg-[#F43F5E] text-white text-xs font-black px-4 py-1.5 rounded-full shadow-lg">
+                      <div className="absolute -top-4 right-1/2 translate-x-1/2 bg-[#38BDF8] text-[#0F172A] text-xs font-black px-4 py-1.5 rounded-full shadow-lg">
                         محبوب‌ترین انتخاب نوجوانان ⭐
                       </div>
                     )}
@@ -960,7 +960,7 @@ export default function App() {
                       <div className="space-y-3 pt-4 border-t border-white/10">
                         {plan.features.map((feat, idx) => (
                           <div key={idx} className="flex items-start gap-2.5 text-xs text-neutral-200">
-                            <Check className="w-4 h-4 text-[#F43F5E] shrink-0 mt-0.5" />
+                            <Check className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
                             <span>{feat}</span>
                           </div>
                         ))}
@@ -969,13 +969,13 @@ export default function App() {
 
                     <div className="pt-8">
                       {isCurrent ? (
-                        <div className="w-full bg-[#4F46E5]/20 border border-[#4F46E5]/40 text-[#1E1B4B] font-extrabold py-3 rounded-2xl text-center text-sm">
+                        <div className="w-full bg-[#38BDF8]/20 border border-[#38BDF8]/40 text-[#0F172A] font-extrabold py-3 rounded-2xl text-center text-sm">
                           پلن فعال فعلی شما ✓
                         </div>
                       ) : (
                         <button
                           onClick={() => handleStartPayment(plan.id)}
-                          className="w-full bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-extrabold py-3.5 rounded-2xl shadow-lg transition-all text-sm flex items-center justify-center gap-2"
+                          className="w-full bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold py-3.5 rounded-2xl shadow-lg transition-all text-sm flex items-center justify-center gap-2"
                         >
                           <span>انتخاب و خرید {plan.name}</span>
                         </button>
@@ -995,11 +995,11 @@ export default function App() {
       {/* CHECKOUT & PAYMENT MODAL */}
       {selectedPlanForCheckout && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#1E1B4B] border border-white/20 w-full max-w-lg rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl animate-scaleUp">
+          <div className="bg-[#0F172A] border border-white/20 w-full max-w-lg rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl animate-scaleUp">
             
             <div className="flex items-center justify-between">
               <h3 className="text-xl font-black text-white flex items-center gap-2">
-                <CreditCard className="w-5 h-5 text-[#F43F5E]" />
+                <CreditCard className="w-5 h-5 text-[#38BDF8]" />
                 <span>تایید و پرداخت اشتراک Danix.ai</span>
               </h3>
               <button 
@@ -1012,7 +1012,7 @@ export default function App() {
 
             {paymentState === 'idle' && (
               <div className="space-y-6">
-                <div className="p-4 rounded-2xl bg-[#4F46E5]/30 border border-white/10 space-y-2">
+                <div className="p-4 rounded-2xl bg-[#38BDF8]/30 border border-white/10 space-y-2">
                   <div className="flex justify-between text-sm">
                     <span className="text-neutral-300">پلن انتخاب شده:</span>
                     <span className="font-bold text-white">
@@ -1021,7 +1021,7 @@ export default function App() {
                   </div>
                   <div className="flex justify-between text-sm">
                     <span className="text-neutral-300">مبلغ قابل پرداخت:</span>
-                    <span className="font-black text-[#F43F5E]">
+                    <span className="font-black text-[#38BDF8]">
                       {billingCycle === 'monthly' 
                         ? PRICING_PLANS.find(p => p.id === selectedPlanForCheckout)?.priceMonthly 
                         : PRICING_PLANS.find(p => p.id === selectedPlanForCheckout)?.priceYearly}
@@ -1035,7 +1035,7 @@ export default function App() {
                     <input 
                       type="text" 
                       defaultValue="۶۰۳۷ ۹974 ۱۲۳۴ ۵۶۷۸" 
-                      className="w-full bg-[#1E1B4B] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
+                      className="w-full bg-[#0F172A] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
                       dir="ltr"
                     />
                   </div>
@@ -1045,7 +1045,7 @@ export default function App() {
                       <input 
                         type="text" 
                         defaultValue="123456" 
-                        className="w-full bg-[#1E1B4B] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
+                        className="w-full bg-[#0F172A] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
                         dir="ltr"
                       />
                     </div>
@@ -1054,7 +1054,7 @@ export default function App() {
                       <input 
                         type="text" 
                         defaultValue="1404 / 889" 
-                        className="w-full bg-[#1E1B4B] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
+                        className="w-full bg-[#0F172A] border border-white/20 rounded-xl px-4 py-3 text-sm text-white font-mono"
                         dir="ltr"
                       />
                     </div>
@@ -1070,7 +1070,7 @@ export default function App() {
                   </button>
                   <button
                     onClick={handleProcessPayment}
-                    className="flex-1 bg-[#F43F5E] hover:bg-[#4F46E5] text-white font-black py-3.5 rounded-2xl text-sm shadow-lg transition-all"
+                    className="flex-1 bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-black py-3.5 rounded-2xl text-sm shadow-lg transition-all"
                   >
                     تایید و پرداخت نهایی ⚡
                   </button>
@@ -1080,7 +1080,7 @@ export default function App() {
 
             {paymentState === 'processing' && (
               <div className="py-12 text-center space-y-4">
-                <RefreshCw className="w-12 h-12 text-[#F43F5E] animate-spin mx-auto" />
+                <RefreshCw className="w-12 h-12 text-[#38BDF8] animate-spin mx-auto" />
                 <h4 className="text-lg font-bold text-white">در حال ارتباط با درگاه بانکی امن...</h4>
                 <p className="text-xs text-neutral-400">لطفاً صبور باشید تا تراکنش تایید شود.</p>
               </div>
@@ -1088,14 +1088,14 @@ export default function App() {
 
             {paymentState === 'success' && (
               <div className="py-8 text-center space-y-4">
-                <div className="w-16 h-16 bg-[#4F46E5]/20 border border-[#4F46E5] text-[#1E1B4B] rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                <div className="w-16 h-16 bg-[#38BDF8]/20 border border-[#38BDF8] text-[#0F172A] rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
                   ✓
                 </div>
                 <h4 className="text-xl font-black text-white">پرداخت موفقیت‌آمیز بود!</h4>
                 <p className="text-xs text-neutral-300">اشتراک شما با موفقیت ارتقا یافت و حساب کاربری فعال شد.</p>
                 <button
                   onClick={() => setSelectedPlanForCheckout(null)}
-                  className="bg-[#4F46E5] hover:bg-[#4F46E5] text-white font-extrabold px-8 py-3 rounded-xl text-sm shadow transition-all"
+                  className="bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0F172A] font-extrabold px-8 py-3 rounded-xl text-sm shadow transition-all"
                 >
                   بازگشت به پنل کاربری
                 </button>
@@ -1107,7 +1107,7 @@ export default function App() {
       )}
 
       {/* Footer */}
-      <footer className="mt-20 border-t border-white/10 bg-[#1E1B4B]/80 py-8 text-center text-xs text-neutral-400">
+      <footer className="mt-20 border-t border-white/10 bg-[#0F172A]/80 py-8 text-center text-xs text-neutral-400">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p>© ۱۴۰۳ پلتفرم Danix.ai. کلیه حقوق برای آکادمی هوش مصنوعی نوجوانان محفوظ است.</p>
           <div className="flex gap-6">
