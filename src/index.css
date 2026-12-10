@@ -1,0 +1,36 @@
+:root {
+  --bg-primary: #1E1B4B;
+  --bg-secondary: #4F46E5;
+  --color-accent: #F43F5E;
+  --color-surface: #1E1B4B;
+  --color-surface-hover: #1E1B4B;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-text-main: #F43F5E;
+  --color-text-muted: #F43F5E;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--color-text-main);
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: right;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1E1B4B;
+}
+::-webkit-scrollbar-thumb {
+  background: #4F46E5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F43F5E;
+}
