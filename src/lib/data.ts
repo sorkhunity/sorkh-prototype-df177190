@@ -1,5 +1,18 @@
 import { Course, Lesson, Badge, UserProfile, PricingPlan } from './types';
 
+export const LEVEL_LABELS: Record<string, string> = {
+  beginner: 'مبتدی',
+  intermediate: 'متوسط',
+  advanced: 'پیشرفته',
+};
+
+export const CATEGORY_LABELS: Record<string, string> = {
+  ai_robotics: 'هوش مصنوعی و رباتیک',
+  game_dev: 'بازی‌سازی',
+  ai: 'هوش مصنوعی',
+  security: 'امنیت',
+};
+
 export const INITIAL_USER: UserProfile = {
   name: 'آریا رادمنش',
   age: 14,
@@ -15,8 +28,8 @@ export const INITIAL_COURSES: Course[] = [
     id: 'ai-bot-maker',
     title: 'ساخت ربات هوشمند دیسکورد و تلگرام با پایتون',
     description: 'یادگیری هوش مصنوعی و ساخت اولین ربات هوشمند شخصی برای بازی و پاسخگویی به چت‌ها با کتابخانه‌های مدرن پایتون.',
-    category: 'هوش مصنوعی و رباتیک',
-    level: 'متوسط',
+    category: 'ai_robotics',
+    level: 'intermediate',
     lessonsCount: 12,
     duration: '۴ ساعت و نیم',
     progress: 65,
@@ -29,8 +42,8 @@ export const INITIAL_COURSES: Course[] = [
     id: 'python-game-dev',
     title: 'بازی‌سازی با پایتون و هوش مصنوعی (PyGame)',
     description: 'ساخت یک بازی دوبعدی هیجان‌انگیز با دشمنان هوشمند و سیستم پاداش‌دهی با هوش مصنوعی.',
-    category: 'بازی‌سازی',
-    level: 'مبتدی',
+    category: 'game_dev',
+    level: 'beginner',
     lessonsCount: 10,
     duration: '۳ ساعت',
     progress: 20,
@@ -43,8 +56,8 @@ export const INITIAL_COURSES: Course[] = [
     id: 'ai-prompt-master',
     title: 'جادوگر پرامپت و ساخت اپ با LLM',
     description: 'چگونه بهترین دستورات را به مدل‌های هوش مصنوعی بدهیم و اپلیکیشن‌های خلاقانه بسازیم.',
-    category: 'هوش مصنوعی',
-    level: 'مبتدی',
+    category: 'ai',
+    level: 'beginner',
     lessonsCount: 8,
     duration: '۲ ساعت',
     progress: 0,
@@ -57,8 +70,8 @@ export const INITIAL_COURSES: Course[] = [
     id: 'python-hacker-ethics',
     title: 'مبانی هک قانون‌مند و امنیت سایبری با پایتون',
     description: 'آشنایی با تست نفوذ مقدماتی، ابزارهای اسکن پورت و امنیت شبکه با اسکریپت‌های پایتون.',
-    category: 'امنیت',
-    level: 'پیشرفته',
+    category: 'security',
+    level: 'advanced',
     lessonsCount: 15,
     duration: '۶ ساعت',
     progress: 0,
